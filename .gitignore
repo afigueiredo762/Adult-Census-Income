@@ -1,0 +1,6 @@
+# Checkpoints de notebooks
+.ipynb_checkpoints/
+
+# CSVs intermediários gerados pelos notebooks
+data/Adult_Census_Income_Clean.csv
+data/Adult_Census_Income_PreGrouping.csv
